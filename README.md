@@ -1,5 +1,12 @@
 # Teste de Força Bruta via SSH com Medusa em Ambiente Ubuntu
-projeto prático desenvolvido pela plataforma DIO com o objetivo de simular um ataque de intrusão de forma ética em um ambiente controlado, para ver os possiveis riscos quando s eutiliza credenciais fracas em serviço de acesso remoto (SSH).
+Atividade prática desenvolvida pela plataforma da DIO com o objetivo de simular um ataque de intrusão de forma ética em um ambiente controlado, para ver os possiveis riscos quando se utiliza credenciais fracas em serviço de acesso remoto (SSH).
+
+## Explicação Rapida de Brute-Force
+
+**Força bruta:** Testa todas as combinações matemáticas possiveis utilizando letras, numeros e caracteres especiais, é muito demorado para senhas longas
+
+**Ataque de Dicionário:** Utiliza uma lista prévia de nome de usuários e senhas comuns, é muito mais rápido porque as pessoas costumam a utilizar senhas comuns 
+
 
 ## Cenário
 **Alvo:** Maquina Virtual / host com Ubuntu desktop
@@ -109,6 +116,11 @@ cat relatorio_mensal.txt
 
 3. **Alterar a Porta Padrão (22):**
    Reduz o ruído de scanners automáticos da internet (embora não substitua uma autenticação forte).
+
+
+##Reflexão Ética
+
+O mundo da cybersegurança é mais vunerável do que parece, pois não existe sistemas 100% seguro, alguma brecha tem! Como hacker ético tenho que desenvolver métodos e práticas para preservar informações, para manter a confidencialidade, integridade e disponibilidade dessas informações sem comprometer danos a empresas e a clientes, sendo uma hacker ético e tendo a ciência de tecnologias de invasão devo usa-las somente para o bem sem prejudicar o próximo expondo suas informações ou segredos. Afinal nem toda informção tem que estar em minhas mãos!
 
    
 ## 👨‍💻 Autor
