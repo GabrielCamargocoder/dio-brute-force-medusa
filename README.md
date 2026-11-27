@@ -1,5 +1,7 @@
-# Teste de Força Bruta via SSH com Medusa em Ambiente Ubuntu
+# Teste de ataque de dicionário via SSH com Medusa em Ambiente Ubuntu
 Atividade prática desenvolvida pela plataforma da DIO com o objetivo de simular um ataque de intrusão de forma ética em um ambiente controlado, para ver os possiveis riscos quando se utiliza credenciais fracas em serviço de acesso remoto (SSH).
+
+---
 
 ## Explicação Rapida de Brute-Force
 
@@ -7,6 +9,7 @@ Atividade prática desenvolvida pela plataforma da DIO com o objetivo de simular
 
 **Ataque de Dicionário:** Utiliza uma lista prévia de nome de usuários e senhas comuns, é muito mais rápido porque as pessoas costumam a utilizar senhas comuns 
 
+---
 
 ## Cenário
 **Alvo:** Maquina Virtual / host com Ubuntu desktop
@@ -16,6 +19,8 @@ Atividade prática desenvolvida pela plataforma da DIO com o objetivo de simular
 **Conta Alvo:** Usuário de departamanto (`financeiro`)
 
 **Objetivo:** Demonstrar como se pode invadir um sistema e obter informações conficendiciais com uma credencial fraca utilizando o Medusa
+
+---
 
 ## Ferramentas Utilizadas
 
@@ -29,6 +34,8 @@ Atividade prática desenvolvida pela plataforma da DIO com o objetivo de simular
 **Serviço Utilizado:** OpenSSH Server (`sshd`)
 
 **Wodlist:** Dicionário de senhas e usuários comuns
+
+---
 
 ## Passo a Passo da Execução
 
@@ -55,6 +62,8 @@ EOF
 exit
 
 ```
+---
+
 ### 2. Execução do Teste
 
 **Criação da Wordlist**
@@ -81,6 +90,8 @@ medusa -h 192.168.56.104 -U users.txt -P senhas.txt -M ssh -t 4
 
 ![Execução do Medusa](Account_Found.jpeg)
 
+---
+
 ### 3. Pós Exploração (Acesso Remoto via SSH)
 
 Após ter a credencial obtida, podemos navegar pela conta do usuário e procurar por repositórios com informçaões confidencias!
@@ -101,6 +112,7 @@ cat relatorio_mensal.txt
 
 2. **Ausência de Restrições:** Serviços SSH sem controle de tentativas permitem que o atacante posssa utilizar várias tentativas de invasão por ataque de força bruta.
 
+---
 
 ## Medidas de Defesa
 
@@ -117,12 +129,14 @@ cat relatorio_mensal.txt
 3. **Alterar a Porta Padrão (22):**
    Reduz o ruído de scanners automáticos da internet (embora não substitua uma autenticação forte).
 
+---
 
 ## Reflexão Ética
 
-O mundo da cybersegurança é mais vunerável do que parece, pois não existe sistemas 100% seguro, alguma brecha tem! Como hacker ético tenho que desenvolver métodos e práticas para preservar informações, para manter a confidencialidade, integridade e disponibilidade dessas informações sem comprometer danos a empresas e a clientes, sendo uma hacker ético e tendo a ciência de tecnologias de invasão devo usa-las somente para o bem sem prejudicar o próximo expondo suas informações ou segredos. Afinal nem toda informção tem que estar em minhas mãos!
+> "O mundo da cybersegurança é mais vunerável do que parece, pois não existe sistemas 100% seguro, alguma brecha tem! Como hacker ético tenho que desenvolver métodos e práticas para preservar informações, para manter a confidencialidade, integridade e disponibilidade dessas informações sem comprometer danos a empresas e a clientes, sendo uma hacker ético e tendo a ciência de tecnologias de invasão devo usa-las somente para o bem sem prejudicar o próximo expondo suas informações ou segredos. Afinal nem toda informção tem que estar em minhas mãos!"
 
-   
+---
+
 ## 👨‍💻 Autor
 - **Gabriel Camargo**
 - GitHub: [@GabrielCamargocoder](https://github.com/GabrielCamargocoder)
