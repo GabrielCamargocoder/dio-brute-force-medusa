@@ -102,7 +102,7 @@ cat relatorio_mensal.txt
 2. **Ausência de Restrições:** Serviços SSH sem controle de tentativas permitem que o atacante posssa utilizar várias tentativas de invasão por ataque de força bruta.
 
 
-##Medidas de Defesa
+## Medidas de Defesa
 
 1.**Desabilitar Login por Senha:**
    Configurar autenticação exclusiva via chaves públicas no `/etc/ssh/sshd_config`:
@@ -118,7 +118,7 @@ cat relatorio_mensal.txt
    Reduz o ruído de scanners automáticos da internet (embora não substitua uma autenticação forte).
 
 
-##Reflexão Ética
+## Reflexão Ética
 
 O mundo da cybersegurança é mais vunerável do que parece, pois não existe sistemas 100% seguro, alguma brecha tem! Como hacker ético tenho que desenvolver métodos e práticas para preservar informações, para manter a confidencialidade, integridade e disponibilidade dessas informações sem comprometer danos a empresas e a clientes, sendo uma hacker ético e tendo a ciência de tecnologias de invasão devo usa-las somente para o bem sem prejudicar o próximo expondo suas informações ou segredos. Afinal nem toda informção tem que estar em minhas mãos!
 
