@@ -19,7 +19,7 @@ Atividade prática desenvolvida pela plataforma da [DIO](https://dio.me) com o o
 - **Serviço Utilizado:** Servidor OpenSSH (`sshd`)
 - **Wordlist:** Dicionário de senhas (`senhas.txt`) e usuários (`users.txt`)
 ---
-## 🚀 Passo a Passo da Execução
+##  Passo a Passo da Execução
 ### 1. Preparação do Ambiente no Ubuntu
 Configurando o usuário e criando o arquivo confidencial simulado:
 ```bash
@@ -40,6 +40,10 @@ exit
 ```
 ---
 ### 2. Execução do Teste com Medusa
+Criando a Wordlist para o teste
+
+![Criação do dDicionário](Wordlist.jpeg)
+
 No Kali Linux, após a criação das listas de usuários e senhas, o Medusa foi configurado para testar as combinações contra o serviço remoto SSH do Ubuntu:
 ```bash
 medusa -h 192.168.56.104 -U users.txt -P senhas.txt -M ssh -t 4
@@ -50,6 +54,8 @@ medusa -h 192.168.56.104 -U users.txt -P senhas.txt -M ssh -t 4
 > - `-P`: Lista com as senhas a testar (`senhas.txt`).
 > - `-M ssh`: Módulo do protocolo SSH.
 > - `-t 4`: Número de threads simultâneas para acelerar o teste.
+
+![Execução do Medusa](Account_Found.jpeg)
 ---
 ### 3. Pós-Exploração (Acesso Remoto via SSH)
 Após obter a credencial válida com o Medusa, realizamos o login legítimo para navegar pelo ambiente do usuário e encontrar as informações confidenciais:
@@ -60,6 +66,7 @@ ssh isa_financeiro@192.168.56.104
 cd relatorios
 cat lucro_anual.txt
 ```
+![Buscando por arquivos confidenciais](Pos_exploracao.jpeg)
 ---
 ##  Análise de Risco
 1. **Comprometimento de Conta Crítica:** O setor financeiro lida com dados sensíveis e conformidade com a **LGPD**. O vazamento desses dados pode comprometer tanto a empresa quanto seus clientes, tendo informações expostas, vendidas ou utilizadas para espionagem industrial e extorsão.
