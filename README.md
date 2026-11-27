@@ -137,7 +137,7 @@ cat relatorio_mensal.txt
 
 ---
 
-## 👨‍💻 Autor
+## Autor
 - **Gabriel Camargo**
 - GitHub: [@GabrielCamargocoder](https://github.com/GabrielCamargocoder)
 
